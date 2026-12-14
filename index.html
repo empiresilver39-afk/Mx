@@ -5,138 +5,646 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#170d1b">
-<title>Happy Birthday, Youstina ❤️</title>
+<title>Happy Birthday Youstina ❤️</title>
+
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
-:root{--bg:#170d1b;--pink:#f5a9c4;--cream:#fff4ed;--muted:#e5cbd5}
+
+:root {
+ --bg:#170d1b;
+ --pink:#f5a9c4;
+ --cream:#fff4ed;
+ --muted:#e5cbd5;
+}
+
 *{box-sizing:border-box}
+
 html{scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(ellipse at 50% -10%,#63334e 0%,#291626 38%,var(--bg) 75%);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.17;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:34px 34px;z-index:0}
+
+body{
+ margin:0;
+ background:radial-gradient(ellipse at 50% -10%,#63334e 0%,#291626 38%,var(--bg) 75%);
+ color:var(--cream);
+ font-family:'DM Sans',sans-serif;
+ overflow-x:hidden;
+}
+
+body:before{
+ content:"";
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ opacity:.17;
+ background-image:radial-gradient(#fff 1px,transparent 1px);
+ background-size:34px 34px;
+ z-index:0;
+}
+
 button{font:inherit}
-#gate{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:24px;background:linear-gradient(145deg,rgba(23,13,27,.96),rgba(65,29,51,.96))}
-.gate-card{width:min(430px,100%);text-align:center;padding:42px 28px;border:1px solid #f5a9c455;border-radius:28px;background:#241521dd;box-shadow:0 25px 90px #0008;backdrop-filter:blur(14px)}
-.gate-heart{font-size:42px;animation:pulse 1.8s infinite}
+
+#gate{
+ position:fixed;
+ inset:0;
+ z-index:20;
+ display:grid;
+ place-items:center;
+ padding:24px;
+ background:linear-gradient(145deg,rgba(23,13,27,.96),rgba(65,29,51,.96));
+}
+
+.gate-card{
+ width:min(430px,100%);
+ text-align:center;
+ padding:42px 28px;
+ border:1px solid #f5a9c455;
+ border-radius:28px;
+ background:#241521dd;
+ box-shadow:0 25px 90px #0008;
+ backdrop-filter:blur(14px);
+}
+
+.gate-heart{
+ font-size:42px;
+ animation:pulse 1.8s infinite;
+}
+
 h1,h2,.serif{font-family:'Playfair Display',serif}
-.gate-card h1{font-size:clamp(30px,8vw,42px);margin:12px 0 8px}
+
+.gate-card h1{
+ font-size:clamp(30px,8vw,42px);
+ margin:12px 0 8px;
+}
+
 .gate-card p{color:var(--muted);margin:0 0 24px}
-#password{width:100%;padding:15px;border-radius:14px;border:1px solid #f5a9c477;background:#170d1b;color:white;text-align:center;font-size:22px;letter-spacing:9px;outline:none}
-#unlock{margin-top:14px;width:100%;border:0;border-radius:14px;padding:14px;background:linear-gradient(100deg,#e88eaf,#ffd1d9);color:#381b2b;font-weight:700;cursor:pointer}
-#error{height:22px;color:#ff9eae;font-size:13px;margin-top:10px}
-#site{display:none;position:relative;z-index:1}
-.hero{min-height:92vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:80px 22px 55px;position:relative}
-.hero-inner{max-width:850px;animation:rise 1.2s ease both}
-.eyebrow{letter-spacing:5px;text-transform:uppercase;color:var(--pink);font-size:11px;font-weight:700}
-.hero h1{font-size:clamp(48px,11vw,100px);line-height:.98;margin:22px 0 18px;text-shadow:0 8px 35px #f5a9c433}
-.hero h1 span{color:var(--pink);display:block}
-.hero p{font-size:clamp(16px,3vw,20px);color:#f2dce5;margin:0 auto;max-width:580px}
-.scroll{margin-top:38px;color:var(--pink);font-size:12px;letter-spacing:3px;text-transform:uppercase}
-.scroll b{display:block;font-size:24px;margin-top:9px;animation:bob 1.5s infinite}
-.section{width:min(1050px,calc(100% - 34px));margin:0 auto;padding:55px 0}
-.section-title{text-align:center;margin-bottom:28px}
-.section-title .eyebrow{font-size:10px}
-.section-title h2{font-size:clamp(32px,7vw,52px);margin:10px 0;color:var(--cream)}
-.letter{max-width:790px;margin:0 auto;padding:clamp(25px,6vw,48px);border:1px solid #f5a9c44d;border-radius:25px;background:linear-gradient(135deg,#ffffff0c,#f5a9c40b);box-shadow:0 20px 70px #0002;text-align:center}
-.letter .small-heart{font-size:27px;margin-bottom:18px}
-.letter p{font-size:clamp(15px,2.6vw,18px);line-height:1.9;color:#f7e8ed;margin:0 0 14px}
-.letter .sign{font-family:'Playfair Display',serif;color:var(--pink);font-size:24px;margin-top:22px}
-.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.photo{margin:0;position:relative;overflow:hidden;border-radius:18px;background:#352333;aspect-ratio:4/5;border:1px solid #f5a9c433;box-shadow:0 14px 35px #0004;transform:translateY(22px);opacity:0;transition:transform .8s ease,opacity .8s ease}
-.photo.visible{transform:translateY(0);opacity:1}
-.photo:nth-child(3n+1){aspect-ratio:4/5}
-.photo:nth-child(3n){aspect-ratio:5/4}
-.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s ease}
-.photo:hover img{transform:scale(1.045)}
-.photo:after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,#160b16aa);pointer-events:none}
-.music-card{max-width:560px;margin:0 auto;text-align:center;padding:30px 22px;border:1px solid #f5a9c44d;border-radius:22px;background:#ffffff0a}
-.disc{width:90px;height:90px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#f8d9e4 0 8%,#5e2c49 9% 30%,#d98bab 31% 34%,#261321 35% 100%);box-shadow:0 0 35px #f5a9c455}
+
+.eyebrow{
+ letter-spacing:5px;
+ text-transform:uppercase;
+ color:var(--pink);
+ font-size:11px;
+ font-weight:700;
+}
+
+#password{
+ width:100%;
+ padding:15px;
+ border-radius:14px;
+ border:1px solid #f5a9c477;
+ background:#170d1b;
+ color:white;
+ text-align:center;
+ font-size:22px;
+ letter-spacing:9px;
+ outline:none;
+}
+
+#unlock{
+ margin-top:14px;
+ width:100%;
+ border:0;
+ border-radius:14px;
+ padding:14px;
+ background:linear-gradient(100deg,#e88eaf,#ffd1d9);
+ color:#381b2b;
+ font-weight:700;
+ cursor:pointer;
+}
+
+#error{
+ height:22px;
+ color:#ff9eae;
+ font-size:13px;
+ margin-top:10px;
+}
+
+#site{
+ display:none;
+ position:relative;
+ z-index:1;
+}
+
+.hero{
+ min-height:92vh;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ text-align:center;
+ padding:80px 22px 55px;
+}
+
+.hero-inner{
+ max-width:850px;
+ animation:rise 1.2s ease both;
+}
+
+.hero h1{
+ font-size:clamp(48px,11vw,100px);
+ line-height:.98;
+ margin:22px 0 18px;
+ text-shadow:0 8px 35px #f5a9c433;
+}
+
+.hero h1 span{
+ color:var(--pink);
+ display:block;
+}
+
+.hero p{
+ font-size:clamp(16px,3vw,20px);
+ color:#f2dce5;
+ margin:0 auto;
+ max-width:580px;
+}
+
+.scroll{
+ margin-top:38px;
+ color:var(--pink);
+ font-size:12px;
+ letter-spacing:3px;
+ text-transform:uppercase;
+}
+
+.scroll b{
+ display:block;
+ font-size:24px;
+ margin-top:9px;
+ animation:bob 1.5s infinite;
+}
+
+.section{
+ width:min(1050px,calc(100% - 34px));
+ margin:0 auto;
+ padding:55px 0;
+}
+
+.section-title{
+ text-align:center;
+ margin-bottom:28px;
+}
+
+.section-title h2{
+ font-size:clamp(32px,7vw,52px);
+ margin:10px 0;
+ color:var(--cream);
+}
+
+.letter{
+ max-width:790px;
+ margin:0 auto;
+ padding:clamp(25px,6vw,48px);
+ border:1px solid #f5a9c44d;
+ border-radius:25px;
+ background:linear-gradient(135deg,#ffffff0c,#f5a9c40b);
+ box-shadow:0 20px 70px #0002;
+ text-align:center;
+}
+
+.letter .small-heart{
+ font-size:27px;
+ margin-bottom:18px;
+}
+
+.letter p{
+ font-size:clamp(15px,2.6vw,18px);
+ line-height:1.9;
+ color:#f7e8ed;
+ margin:0 0 14px;
+}
+
+.letter .sign{
+ font-family:'Playfair Display',serif;
+ color:var(--pink);
+ font-size:24px;
+ margin-top:22px;
+}
+
+/* PHOTO GALLERY */
+
+.gallery{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:14px;
+}
+
+.photo{
+ margin:0;
+ position:relative;
+ overflow:hidden;
+ border-radius:18px;
+ background:#352333;
+ aspect-ratio:4/5;
+ border:1px solid #f5a9c433;
+ box-shadow:0 14px 35px #0004;
+ opacity:1;
+ transform:none;
+}
+
+.photo img{
+ width:100%;
+ height:100%;
+ object-fit:cover;
+ display:block;
+ transition:transform .8s ease;
+}
+
+.photo:hover img{
+ transform:scale(1.045);
+}
+
+.photo:after{
+ content:"";
+ position:absolute;
+ inset:55% 0 0;
+ background:linear-gradient(transparent,#160b16aa);
+ pointer-events:none;
+}
+
+.photo:nth-child(3n){
+ aspect-ratio:5/4;
+}
+
+/* MUSIC */
+
+.music-card{
+ max-width:560px;
+ margin:0 auto;
+ text-align:center;
+ padding:30px 22px;
+ border:1px solid #f5a9c44d;
+ border-radius:22px;
+ background:#ffffff0a;
+}
+
+.disc{
+ width:90px;
+ height:90px;
+ margin:0 auto 18px;
+ border-radius:50%;
+ display:grid;
+ place-items:center;
+ background:radial-gradient(circle,#f8d9e4 0 8%,#5e2c49 9% 30%,#d98bab 31% 34%,#261321 35% 100%);
+ box-shadow:0 0 35px #f5a9c455;
+}
+
 .disc.playing{animation:spin 5s linear infinite}
-.music-card h3{font-family:'Playfair Display',serif;font-size:25px;margin:0 0 7px}
-.music-card p{color:var(--muted);font-size:13px;margin:0 0 18px}
-#musicToggle{border:1px solid #f5a9c488;background:#f5a9c4;color:#311725;border-radius:999px;padding:12px 24px;font-weight:700;cursor:pointer}
-footer{text-align:center;padding:55px 20px 70px;color:#d9b8c7;font-size:13px}
-footer .heart{font-size:25px;display:block;margin-bottom:12px}
-#confetti{position:fixed;inset:0;pointer-events:none;z-index:10;overflow:hidden}
-.petal{position:absolute;top:-20px;font-size:18px;animation:fall linear forwards}
-@keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
-@keyframes pulse{50%{transform:scale(1.15)}}
-@keyframes bob{50%{transform:translateY(7px)}}
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes fall{to{transform:translateY(110vh) rotate(500deg);opacity:0}}
-@media(min-width:700px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.photo:nth-child(3n){aspect-ratio:4/5}.photo:nth-child(4n+2){aspect-ratio:5/4}}
-@media(max-width:420px){.gallery{gap:9px}.photo{border-radius:13px}.section{padding:38px 0}}
+
+.music-card h3{
+ font-family:'Playfair Display',serif;
+ font-size:25px;
+ margin:0 0 7px;
+}
+
+.music-card p{
+ color:var(--muted);
+ font-size:13px;
+ margin:0 0 18px;
+}
+
+#musicToggle{
+ border:1px solid #f5a9c488;
+ background:#f5a9c4;
+ color:#311725;
+ border-radius:999px;
+ padding:12px 24px;
+ font-weight:700;
+ cursor:pointer;
+}
+
+footer{
+ text-align:center;
+ padding:55px 20px 70px;
+ color:#d9b8c7;
+ font-size:13px;
+}
+
+footer .heart{
+ font-size:25px;
+ display:block;
+ margin-bottom:12px;
+}
+
+#confetti{
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ z-index:10;
+ overflow:hidden;
+}
+
+.petal{
+ position:absolute;
+ top:-20px;
+ font-size:18px;
+ animation:fall linear forwards;
+}
+
+@keyframes rise{
+ from{opacity:0;transform:translateY(25px)}
+ to{opacity:1;transform:translateY(0)}
+}
+
+@keyframes pulse{
+ 50%{transform:scale(1.15)}
+}
+
+@keyframes bob{
+ 50%{transform:translateY(7px)}
+}
+
+@keyframes spin{
+ to{transform:rotate(360deg)}
+}
+
+@keyframes fall{
+ to{transform:translateY(110vh) rotate(500deg);opacity:0}
+}
+
+@media(min-width:700px){
+ .gallery{
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+ }
+ .photo:nth-child(3n){aspect-ratio:4/5}
+ .photo:nth-child(4n+2){aspect-ratio:5/4}
+}
+
+@media(max-width:420px){
+ .gallery{gap:9px}
+ .photo{border-radius:13px}
+ .section{padding:38px 0}
+}
 </style>
 </head>
+
 <body>
+
+<!-- PASSWORD SCREEN -->
+
 <div id="gate">
-  <div class="gate-card">
-    <div class="gate-heart">💗</div>
-    <div class="eyebrow">A little surprise for you</div>
-    <h1>For Youstina</h1>
-    <p>Enter the secret code to open your birthday surprise.</p>
-    <input id="password" type="password" inputmode="numeric" maxlength="4" placeholder="••••" aria-label="Password">
-    <button id="unlock">Open my surprise ✨</button>
-    <div id="error"></div>
-  </div>
+ <div class="gate-card">
+  <div class="gate-heart">💗</div>
+  <div class="eyebrow">A little surprise for you</div>
+  <h1>For Youstina</h1>
+  <p>Enter the secret code to open your birthday surprise.</p>
+
+  <input
+   id="password"
+   type="password"
+   inputmode="numeric"
+   maxlength="4"
+   placeholder="••••"
+   aria-label="Password"
+  >
+
+  <button id="unlock">Open my surprise ✨</button>
+  <div id="error"></div>
+ </div>
 </div>
+
+<!-- MAIN WEBSITE -->
+
 <div id="site">
-  <header class="hero">
-    <div class="hero-inner">
-      <div class="eyebrow">A day as special as you</div>
-      <h1>Happy Birthday<span> Youstina</span></h1>
-      <p>Today is all about celebrating the beautiful soul you are. You deserve the sweetest things in life. 🎂</p>
-      <div class="scroll">A little love, just for you <b>↓</b></div>
-    </div>
-  </header>
-  <section class="section">
-    <div class="section-title"><div class="eyebrow">From my heart</div><h2>A birthday note</h2></div>
-    <article class="letter">
-      <div class="small-heart">❤️</div>
-      <p>Happy birthday to my beautiful Youstina🎂❤️❤️🥰🥰</p>
-      <p>I’m so lucky to have you in my life. You are more than just a best friend to me, you’re a piece of my heart. Thank you for being there, for all the laughs, the memories, and all the little moments that mean so much to me.</p>
-      <p>I hope you always stay happy and get everything you wish for. You deserve all the love and happiness in the world.</p>
-      <p>Love you so much, my girl. So grateful to have you❤️❤️❤️😘</p>
-      <div class="sign">With lots of love ♡</div>
-    </article>
-  </section>
-  <section class="section">
-    <div class="section-title"><div class="eyebrow">Little moments, big memories</div><h2>Our memories</h2></div>
-    <div class="gallery" id="gallery">
-      <figure class="photo"><img src="https://raw.githubusercontent.com/empiresilver39-afk/Mx/refs/heads/main/072ecfe9-f538-4f34-a1a3-918074724efc.jpeg" alt="Memory 1" loading="lazy"></figure>
-      <figure class="photo"><img src="https://raw.githubusercontent.com/empiresilver39-afk/Mx/refs/heads/main/217b9b1c-891d-408b-b5df-8b81a836e811.jpeg" alt="Memory 2" loading="lazy"></figure>
-      <figure class="photo"><img src="https://raw.githubusercontent.com/empiresilver39-afk/Mx/refs/heads/main/52f1889e-d67b-456c-8573-a2e0e0eec4c6.jpeg" alt="Memory 3" loading="lazy"></figure>
-      <figure class="photo"><img src="https://raw.githubusercontent.com/empiresilver39-afk/Mx/refs/heads/main/669faaba-9bbc-4f9e-9d7b-c674d296345b.jpeg" alt="Memory 4" loading="lazy"></figure>
-      <figure class="photo"><img src="https://raw.githubusercontent.com/empiresilver39-afk/Mx/refs/heads/main/9b247618-e263-45e9-9130-46f1fb5e5393.jpeg" alt="Memory 5" loading="lazy"></figure>
-      <figure class="photo"><img src="https://raw.githubusercontent.com/empiresilver39-afk/Mx/refs/heads/main/c7cdbe42-12fc-4adf-8434-527ad461381f.jpeg" alt="Memory 6" loading="lazy"></figure>
-      <figure class="photo"><img src="https://raw.githubusercontent.com/empiresilver39-afk/Mx/refs/heads/main/cef88ded-272f-4292-a776-3a569c871042.jpeg" alt="Memory 7" loading="lazy"></figure>
-      <figure class="photo"><img src="https://raw.githubusercontent.com/empiresilver39-afk/Mx/refs/heads/main/e0fb1bb0-3061-401b-af46-3e8c347bd79c.jpeg" alt="Memory 8" loading="lazy"></figure>
-    </div>
-  </section>
-  <section class="section">
-    <div class="section-title"><div class="eyebrow">A song for your day</div><h2>Press play, birthday girl</h2></div>
-    <div class="music-card">
-      <div class="disc" id="disc">♫</div>
-      <h3>كل سنة</h3>
-      <p>محمود العسيلي · Just for you ❤️</p>
-      <button id="musicToggle">▶ Play our song</button>
-      <audio id="song" preload="auto" loop src="https://raw.githubusercontent.com/empiresilver39-afk/Mx/refs/heads/main/Albumaty.Com_mhmwd_alasyly_kl_snt_-_ealan_wady_dglt_llttwyr_alakary.mp3"></audio>
-    </div>
-  </section>
-  <footer><span class="heart">❤️</span>Made with love, just for Youstina.<br>May your year be as beautiful as your heart.</footer>
+
+<header class="hero">
+ <div class="hero-inner">
+  <div class="eyebrow">A day as special as you</div>
+
+  <h1>
+   Happy Birthday
+   <span>Youstina</span>
+  </h1>
+
+  <p>
+   Today is all about celebrating the beautiful soul you are.
+   You deserve the sweetest things in life. 🎂
+  </p>
+
+  <div class="scroll">
+   A little love, just for you
+   <b>↓</b>
+  </div>
+ </div>
+</header>
+
+<!-- BIRTHDAY MESSAGE -->
+
+<section class="section">
+
+ <div class="section-title">
+  <div class="eyebrow">From my heart</div>
+  <h2>A birthday note</h2>
+ </div>
+
+ <article class="letter">
+
+  <div class="small-heart">❤️</div>
+
+  <p>
+   Happy birthday to my beautiful Youstina🎂❤️❤️🥰🥰
+  </p>
+
+  <p>
+   I’m so lucky to have you in my life. You are more than just a best friend to me, you’re a piece of my heart. Thank you for being there, for all the laughs, the memories, and all the little moments that mean so much to me.
+  </p>
+
+  <p>
+   I hope you always stay happy and get everything you wish for. You deserve all the love and happiness in the world.
+  </p>
+
+  <p>
+   Love you so much, my girl. So grateful to have you❤️❤️❤️😘
+  </p>
+
+  <div class="sign">With lots of love ♡</div>
+
+ </article>
+
+</section>
+
+<!-- PHOTO GALLERY -->
+
+<section class="section">
+
+ <div class="section-title">
+  <div class="eyebrow">Little moments, big memories</div>
+  <h2>Our memories</h2>
+ </div>
+
+ <div class="gallery" id="gallery">
+
+  <figure class="photo">
+   <img src="https://raw.githubusercontent.com/empiresilver39-afk/Mx/refs/heads/main/072ecfe9-f538-4f34-a1a3-918074724efc.jpeg" alt="Memory 1" loading="eager">
+  </figure>
+
+  <figure class="photo">
+   <img src="https://raw.githubusercontent.com/empiresilver39-afk/Mx/refs/heads/main/217b9b1c-891d-408b-b5df-8b81a836e811.jpeg" alt="Memory 2" loading="eager">
+  </figure>
+
+  <figure class="photo">
+   <img src="https://raw.githubusercontent.com/empiresilver39-afk/Mx/refs/heads/main/52f1889e-d67b-456c-8573-a2e0e0eec4c6.jpeg" alt="Memory 3" loading="lazy">
+  </figure>
+
+  <figure class="photo">
+   <img src="https://raw.githubusercontent.com/empiresilver39-afk/Mx/refs/heads/main/669faaba-9bbc-4f9e-9d7b-c674d296345b.jpeg" alt="Memory 4" loading="lazy">
+  </figure>
+
+  <figure class="photo">
+   <img src="https://raw.githubusercontent.com/empiresilver39-afk/Mx/refs/heads/main/9b247618-e263-45e9-9130-46f1fb5e5393.jpeg" alt="Memory 5" loading="lazy">
+  </figure>
+
+  <figure class="photo">
+   <img src="https://raw.githubusercontent.com/empiresilver39-afk/Mx/refs/heads/main/c7cdbe42-12fc-4adf-8434-527ad461381f.jpeg" alt="Memory 6" loading="lazy">
+  </figure>
+
+  <figure class="photo">
+   <img src="https://raw.githubusercontent.com/empiresilver39-afk/Mx/refs/heads/main/cef88ded-272f-4292-a776-3a569c871042.jpeg" alt="Memory 7" loading="lazy">
+  </figure>
+
+  <figure class="photo">
+   <img src="https://raw.githubusercontent.com/empiresilver39-afk/Mx/refs/heads/main/e0fb1bb0-3061-401b-af46-3e8c347bd79c.jpeg" alt="Memory 8" loading="lazy">
+  </figure>
+
+ </div>
+</section>
+
+<!-- MUSIC PLAYER -->
+
+<section class="section">
+
+ <div class="section-title">
+  <div class="eyebrow">A song for your day</div>
+  <h2>Press play, birthday girl</h2>
+ </div>
+
+ <div class="music-card">
+
+  <div class="disc" id="disc">♫</div>
+
+  <h3>كل سنة</h3>
+
+  <p>محمود العسيلي · Just for you ❤️</p>
+
+  <button id="musicToggle">▶ Play our song</button>
+
+  <audio
+   id="song"
+   preload="auto"
+   loop
+   src="https://raw.githubusercontent.com/empiresilver39-afk/Mx/refs/heads/main/Albumaty.Com_mhmwd_alasyly_kl_snt_-_ealan_wady_dglt_llttwyr_alakary.mp3">
+  </audio>
+
+ </div>
+
+</section>
+
+<footer>
+ <span class="heart">❤️</span>
+ Made with love, just for Youstina.
+ <br>
+ May your year be as beautiful as your heart.
+</footer>
+
 </div>
+
 <div id="confetti"></div>
+
 <script>
-const gate=document.getElementById('gate'),site=document.getElementById('site'),pass=document.getElementById('password'),error=document.getElementById('error');
-function unlock(){if(pass.value==='1912'){gate.style.display='none';site.style.display='block';document.body.style.overflowX='hidden';celebrate();setTimeout(()=>document.getElementById('song').play().catch(()=>{}),500);}else{error.textContent='Oops! Try the code again 💗';pass.value='';}}
+
+const gate=document.getElementById('gate');
+const site=document.getElementById('site');
+const pass=document.getElementById('password');
+const error=document.getElementById('error');
+
+function unlock(){
+
+ if(pass.value==='1912'){
+
+  gate.style.display='none';
+  site.style.display='block';
+
+  document.body.style.overflowX='hidden';
+
+  celebrate();
+
+  // Attempt autoplay; if blocked, use the play button.
+  document.getElementById('song').play().catch(()=>{});
+
+ }else{
+
+  error.textContent='Oops! Try the code again 💗';
+  pass.value='';
+
+ }
+
+}
+
 document.getElementById('unlock').addEventListener('click',unlock);
-pass.addEventListener('keydown',e=>{if(e.key==='Enter')unlock()});
-const song=document.getElementById('song'),toggle=document.getElementById('musicToggle'),disc=document.getElementById('disc');
-function updateMusic(){const playing=!song.paused;toggle.textContent=playing?'Ⅱ Pause song':'▶ Play our song';disc.classList.toggle('playing',playing)}
-toggle.addEventListener('click',()=>{if(song.paused)song.play().catch(()=>{});else song.pause();updateMusic()});
-song.addEventListener('play',updateMusic);song.addEventListener('pause',updateMusic);
-const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
-document.querySelectorAll('.photo').forEach(el=>observer.observe(el));
-function celebrate(){const holder=document.getElementById('confetti');const symbols=['♥','✦','💗','✨'];for(let i=0;i<28;i++){const p=document.createElement('span');p.className='petal';p.textContent=symbols[Math.floor(Math.random()*symbols.length)];p.style.left=Math.random()*100+'%';p.style.animationDuration=(4+Math.random()*5)+'s';p.style.animationDelay=Math.random()*2+'s';holder.appendChild(p);setTimeout(()=>p.remove(),10000)}}
+
+pass.addEventListener('keydown',e=>{
+ if(e.key==='Enter')unlock();
+});
+
+// MUSIC
+
+const song=document.getElementById('song');
+const toggle=document.getElementById('musicToggle');
+const disc=document.getElementById('disc');
+
+function updateMusic(){
+
+ const playing=!song.paused;
+
+ toggle.textContent=playing?'Ⅱ Pause song':'▶ Play our song';
+
+ disc.classList.toggle('playing',playing);
+
+}
+
+toggle.addEventListener('click',()=>{
+
+ if(song.paused){
+  song.play().catch(()=>{});
+ }else{
+  song.pause();
+ }
+
+ updateMusic();
+
+});
+
+song.addEventListener('play',updateMusic);
+song.addEventListener('pause',updateMusic);
+
+// CELEBRATION EFFECT
+
+function celebrate(){
+
+ const holder=document.getElementById('confetti');
+ const symbols=['♥','✦','💗','✨'];
+
+ for(let i=0;i<28;i++){
+
+  const p=document.createElement('span');
+
+  p.className='petal';
+
+  p.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+
+  p.style.left=Math.random()*100+'%';
+
+  p.style.animationDuration=(4+Math.random()*5)+'s';
+
+  p.style.animationDelay=Math.random()*2+'s';
+
+  holder.appendChild(p);
+
+  setTimeout(()=>p.remove(),10000);
+
+ }
+
+}
+
 </script>
+
 </body>
 </html>
